@@ -1,0 +1,8 @@
+.git
+.idea
+.settings
+target
+bin
+*.iml
+*.md
+!README.md

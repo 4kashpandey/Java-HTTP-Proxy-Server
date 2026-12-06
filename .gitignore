@@ -1,6 +1,7 @@
 # Compiled Java class files
 *.class
 bin/
+target/
 
 # IDE Metadata
 .project
@@ -16,3 +17,4 @@ cached/
 *.log
 .DS_Store
 Thumbs.db
+FRIENDS_CUSTOMIZATION_GUIDE.md
